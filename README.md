@@ -11,7 +11,6 @@
 
 ## 🚀 About Me
 
-## 🚀 About Me
 
 I'm a Data Science and AI/ML professional with 2+ years of professional experience in Fraud Analytics, Transaction Monitoring, and Data Analysis.
 
