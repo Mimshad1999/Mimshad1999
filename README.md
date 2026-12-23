@@ -5,7 +5,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/mimshad-alam-995a20230/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github)](https://github.com/Mimshad1999)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Practical+AI+Solutions%3BGenerative+AI+%7C+RAG+%7C+Agentic+AI%3BFraud+Analytics+%7C+Machine+Learning)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Data+Science+%7C+Machine+Learning;Python+%7C+SQL+%7C+Data+Analytics;AI+%7C+Generative+AI+%7C+LLMs;RAG+%7C+LangGraph+%7C+AI+Agents;Fraud+Analytics+%7C+Predictive+Modeling)
 
 ---
 
