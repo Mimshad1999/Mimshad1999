@@ -1,6 +1,6 @@
 # Hi, I'm Mimshad Alam 👋
 
-### GenAI Engineer | AI/ML Engineer | Python | SQL | RAG | AI Agents
+### Data Scientist | AI/ML Engineer | Python | SQL | Machine Learning | Statistics | Generative AI | RAG | LangGraph
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/mimshad-alam-995a20230/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github)](https://github.com/Mimshad1999)
