@@ -11,15 +11,25 @@
 
 ## 🚀 About Me
 
-I'm an AI/ML and Data Analytics professional with **2+ years of professional experience in Fraud Analytics and Data Analysis**.
+## 🚀 About Me
 
-I combine real-world financial risk experience with hands-on development of AI-powered applications, machine learning solutions, RAG pipelines, and multi-agent systems.
+I'm a Data Science and AI/ML professional with 2+ years of professional experience in Fraud Analytics, Transaction Monitoring, and Data Analysis.
 
-- 🤖 Interested in Generative AI, LLMs, RAG and Agentic AI.
-- 🐍 Working with Python, SQL and Machine Learning.
-- 🔍 Experienced in fraud monitoring, suspicious transaction investigation and risk analysis.
-- 🧠 Building AI agents and practical LLM applications.
-- 🤝 Open to opportunities and collaborations in AI/ML, GenAI and Data Science.
+I have hands-on experience using Python, SQL, Pandas, NumPy, and Machine Learning to analyse data, identify patterns, investigate suspicious transactions, and support data-driven decision-making.
+
+Alongside my analytics experience, I build practical AI-powered applications using Machine Learning, Deep Learning, Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and multi-agent systems.
+
+I'm particularly interested in solving real-world problems through Data Science, Machine Learning, and emerging AI technologies.
+
+🤖 Exploring Data Science, Machine Learning, Generative AI, and Agentic AI.
+
+🐍 Working with Python, SQL, Pandas, NumPy, and Scikit-learn.
+
+📊 Interested in Statistical Analysis, Exploratory Data Analysis, Predictive Modelling, and Data-driven Insights.
+
+🧠 Building AI applications using LangChain, LangGraph, RAG, and LLMs.
+
+🤝 Open to opportunities in Data Science, AI/ML Engineering, and Generative AI.
 
 ## 🛠️ Tech Stack
 
