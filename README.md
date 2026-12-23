@@ -32,21 +32,24 @@ I'm particularly interested in solving real-world problems through Data Science,
 
 ## 🛠️ Tech Stack
 
-**Programming & Data**
+**📊 Data Science & Programming**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![Statistics](https://img.shields.io/badge/Statistics-276DC3)
+![EDA](https://img.shields.io/badge/EDA-2E8B57)
 
-**AI / ML / GenAI**
+**🤖 AI / ML / GenAI**
 
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-orange)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-8A2BE2)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C)
 ![LangGraph](https://img.shields.io/badge/LangGraph-2D6A4F)
 ![RAG](https://img.shields.io/badge/RAG-0A7EA4)
 ![LLMs](https://img.shields.io/badge/LLMs-purple)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 
 **Tools & Frameworks**
 
